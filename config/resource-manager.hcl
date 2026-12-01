@@ -279,7 +279,7 @@ service "extendedlocation" {
 }
 service "fabric" {
   name      = "Fabric"
-  available = ["2023-11-01"]
+  available = ["2023-11-01", "2026-09-01-preview"]
 }
 service "fluidrelay" {
   name      = "FluidRelay"
