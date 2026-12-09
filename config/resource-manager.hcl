@@ -96,7 +96,7 @@ service "certificateregistration" {
 }
 service "chaos" {
   name      = "ChaosStudio"
-  available = ["2023-11-01", "2025-01-01"]
+  available = ["2023-11-01", "2025-01-01", "2026-11-01"]
 }
 service "cloudhealth" {
   name      = "CloudHealth"
